@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-burgundy: #6b1d2e;
+  --color-cream: #f7f4ec;
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply antialiased font-sans text-slate-800 bg-cream selection:bg-burgundy selection:text-white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-slate-900;
+  }
+}
